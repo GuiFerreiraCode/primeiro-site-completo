@@ -1,0 +1,25 @@
+@import url(/assets/style.css);
+
+.banner_header--sobre {
+    display: flex;
+    align-items: center;
+}
+
+.banner_header--sobre p {
+    margin-right: 50px;
+    color: var(--cinza-claro);
+}
+
+.banner_header--sobre h1 {
+    color: var(--cor-primaria);
+    border-bottom: 2px solid var(--cor-primaria);
+    width: fit-content;
+    padding-bottom: 5px;
+}
+
+.care_about {
+    height: auto;
+    width: 500px;
+    margin: 0 50px;
+}
+

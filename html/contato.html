@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laudmed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet"/>
+    <script src="https://kit.fontawesome.com/86eb0db146.js" crossorigin="anonymous"></script>
+    
+    <link rel="stylesheet" href="/assets/contact.css"/>
+    <link rel="shortcut icon" href="/assets/img/laudmedfaviicon.png" type="image/x-icon"/>
+  </head>
+  <body>
+    <header class="header">
+      <!-- Logo -->
+      <div>
+        <ul class="logo-laudmed">
+          <li>
+            <a href="index.html">
+              <img
+                class="logo"
+                src="/assets/img/Logo_Laudmed.webp"
+                alt="Logo Laudmed"
+              />
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Menu navegação -->
+      <nav>
+        <ul class="menu-navegacao">
+          <li><a href="index.html">Página principal</a></li>
+          <li><a href="sobreaclinica.html">Sobre a Clinica</a></li>
+          <li><a href="contato.html" class="menu__color--default">Contato</a></li>
+          <li><a href="horario.html">Horário de Atendimento</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="banner-header">
+        <figure>
+          <img class="cuidar" src="https://www.clinicahsmed.com/assets/img/banner-top/contato.jpg" alt="banner-imagem-de-contato"/>
+        <figure>
+      </section>
+
+      <section id="informacoes_contato">
+        <div class="endereco">
+          <h3>Fale com nossa central de atendimento:</h3>
+          <p>Telefone: (21) 24370432</p>
+          <p>Whatsapp: (21) 999083125</p>
+          <h3 class="nossas_unidades">Nossas unidades:</h3>
+          <p>Barra da Tijuca <br> Recreio dos Bandeirantes</p>
+          <h3 id="redes-sociais" ><span>Siga nossas redes sociais:</span></h3>
+
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/laudmedclinica/" target="_blank" id="instagram"><i class="fa-brands fa-instagram"></i></a>
+              <p><span class="instagram_text">Instagram</span></p>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/grupolaudmed/" target="_blank" id="facebook" ><i class="fa-brands fa-facebook"></i></a>
+              <p><span class="facebook_text">facebook</span></p>
+            </li>
+          </ul>
+        </div>
+
+        <form id="form">
+          <fieldset>
+            <legend>Entre em contato conosco:</legend>
+            
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+            <input type="text" id="text" name="text" title="assunto" placeholder="Assunto" required>  
+            <textarea name="message"  placeholder="Digite sua mensagem aqui" ></textarea>
+            <button type="reset" class="reset">Limpar campos</button>
+            <button type="submit">Enviar formulário</button>
+          </fieldset>  
+          
+        </form>
+
+      </section>
+
+      <section id="map">
+        <div class="map_iframe"> 
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14689.97210884643!2d-43.45655401284181!3d-23.005662999999984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bdcdf7e6607c5%3A0xdb9d69c205ff82ba!2sLAUDMED%20-%20Centro%20de%20Diagn%C3%B3stico%20e%20Pesquisa!5e0!3m2!1spt-BR!2sbr!4v1757446640107!5m2!1spt-BR!2sbr" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+  </main>
+
+    <footer>
+      <div class="container_footer">
+       <div> 
+         <img id="container__logo" src="/assets/img/Logo_Laudmed.webp"   alt="logo-laudmed">
+       </div>
+
+       <div id="exam__booking" class="">
+        <h2 class="footer__h2--align" >Agende seu exame</h2>
+        <p>Tel.: (21) 24370432</p>
+        <p>Wpp.: (21) 999083125 </p>
+       </div>
+
+       <div id="units" >
+        <h2 class="footer__h2--align">Unidades</h2>
+
+        <p>Barra da Tijuca <br> Recreio dos Bandeirantes</p>
+       </div>
+
+       <div id="time_collection_delivery" class="footer__align ">
+        <h2>Horário de funcionamento</h2> <br>
+        <p>Segunda à Sexta: das 07:00 h às 12:00 h</p>
+        <p>Sábado: das 07:00 h às 10:00 h</p>
+       </div>
+
+      </div>
+    </footer>
+  </body>
+</html>
+
+<!-- Formulários | Estruturação e formatação de texto | Mídias | Tabelas 
+  
+ Você deve criar um site de uma clínica médica (você escolhe a especialidade)
+
+Este site deve conter o seguinte menu de navegação:
+
+º Página Principal
+º Sobre a clínica
+º Horário de Atendimento
+º Contato
+º Deve, obrigatoriamente, utilizar todas os assuntos abordados nas aulas.
+
+Página Principal
+
+º Deve ter uma imagem no Header.
+º Em Content uma breve descrição sobre a clínica.
+º Menu e Footer padrões em todas as páginas.
+
+Sobre a clínica
+
+º Deve ter uma imagem diferente no Header.
+º Em Content um texto falando sobre a clínica.
+º Menu e Footer padrões em todas as páginas.
+
+Horário de Atendimento
+
+º Deve ter uma imagem diferente no Header.
+º Em Content um pequeno texto falando sobre os serviços, e uma tabela de preços, onde cada linha é um serviço, com o preço de cada um de acordo com os dias da semana.
+º Menu e Footer padrões em todas as páginas
+
+Contato
+
+º Deve ter uma imagem diferente no Header.
+
+Em Content deve ter:
+
+º Os telefones de contato (celular e whatsapp)
+º Endereço completo da clínica
+º Um Iframe com o Google Maps apontando o endereço da clínica
+º Um formulário de contato com:
+º Nome (type="text")
+º E-mail (type="email")
+º Assunto (type="text")
+º Mensagem (textarea)
+º Botões de envias e limpar formulário
+º Menu e Footer padrões em todas as páginas.
+
+
+-->
